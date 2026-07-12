@@ -1,0 +1,11 @@
+[project]
+name = "diskrep-cli"
+version = "0.1.0"
+description = "Report disk usage for immediate children of a directory."
+requires-python = ">=3.10"
+authors = [{ name = "Marta Ramos" }]
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+diskrep = "diskrep:main"
